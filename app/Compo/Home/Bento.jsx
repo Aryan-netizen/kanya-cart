@@ -8,7 +8,7 @@ const Bento = () => {
           <h3 className="text-[32px] text-center opacity-85 font-bold tracking-tight">
             Testimonials
           </h3>
-          <p className="text-center w-[50%] text-gray-500 mx-auto text-xl">
+          <p className="text-center w-[80%] md:w-[50%] text-gray-500 mx-auto text-xl">
             Join hundreds of successful retailers who trust Kanyakart for
             quality and consistency.From daily wear to festive styles, our
             collections are crafted to sell and satisfy.Let’s grow your business
@@ -17,7 +17,7 @@ const Bento = () => {
         </div>
       </div>
       <div>
-        
+
       </div>
     </div>
   );

@@ -12,25 +12,37 @@ const Hero = () => {
     { src: "/card1/image5.svg", alt: "Image 5" },
     { src: "/card1/image6.svg", alt: "Image 6" },
   ];
+
   return (
-    <div className="pt-24">
-        <div className="flex flex-col justify-center items-center">
-            <div className="flex flex-col gap-2 mx-auto">
-                <h3 className="text-[64px] text-center opacity-85 font-bold tracking-tight">
-                  PREMIUM SALWAR SUITS
-                </h3>
-                <p className="text-center w-[70%] text-gray-500 mx-auto text-2xl">Leading manufacturer of premium Salwar Suits, blending tradition with modern elegance.</p>
-            </div>
-          </div>
-      <CardCarousel
-        images={images}
-        autoplayDelay={8000}
-        showPagination={false}
-        showNavigation={false}
-      />
-      <WrapButton className="mt-10" href="/docs/components/card-carousel">
-        Explore Now
-      </WrapButton>
+    <div className="pt-24 px-4 sm:px-6 lg:px-8">
+      {/* Heading Section */}
+      <div className="flex flex-col justify-center items-center text-center">
+        <div className="flex flex-col gap-4 max-w-4xl">
+          <h3 className="text-3xl sm:text-4xl md:text-5xl lg:text-[64px] font-bold tracking-tight opacity-85 leading-tight">
+            PREMIUM SALWAR SUITS
+          </h3>
+          <p className="text-gray-500 text-base sm:text-lg md:text-xl lg:text-2xl max-w-2xl mx-auto">
+            Leading manufacturer of premium Salwar Suits, blending tradition with modern elegance.
+          </p>
+        </div>
+      </div>
+
+      {/* Carousel */}
+      <div className="mt-8">
+        <CardCarousel
+          images={images}
+          autoplayDelay={8000}
+          showPagination={false}
+          showNavigation={false}
+        />
+      </div>
+
+      {/* Button */}
+      <div className="flex justify-center mt-10">
+        <WrapButton href="/docs/components/card-carousel">
+          Explore Now
+        </WrapButton>
+      </div>
     </div>
   );
 };

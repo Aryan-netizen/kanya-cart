@@ -1,21 +1,23 @@
-import React from 'react'
-import Hero from './Compo/Home/Hero'
-import Second from './Compo/Home/Second'
-import Feature from './Compo/Home/Feature'
-import Bento from './Compo/Home/Bento'
-import Client from './Compo/Home/Client'
-import Update from './Compo/Home/Update'
-const page = () => {
-  return (
-    <main>
-        <Hero/>
-        <Second/>
-        <Feature/>
-        <Bento/>
-        <Client/>
-        <Update/>
-    </main>
-  )
-}
+"use client";
+import React from "react";
+import Hero from "../components/Home/Hero";
+import Second from "../components/Home/Second";
+import Feature from "../components/Home/Feature";
+import Bento from "../components/Home/Bento";
+import Client from "../components/Home/Client";
+import Update from "../components/Home/Update";
 
-export default page
+const Page = () => {
+  return (
+    <main className="w-full overflow-x-hidden">
+      <Hero />
+      <Second />
+      <Feature />
+      <Bento />
+      <Client />
+      <Update />
+    </main>
+  );
+};
+
+export default Page;

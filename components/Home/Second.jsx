@@ -1,7 +1,7 @@
 "use client";
 import React from "react";
-import { CardCarousel2 } from "../../../components/ui/card-2";
-import WrapButton from "../../../components/ui/wrap-button";
+import { CardCarousel2 } from "../ui/card-2";
+import WrapButton from "../ui/wrap-button";
 
 const Second = () => {
   const images = [

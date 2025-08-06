@@ -1,7 +1,7 @@
 "use client";
 import React from "react";
-import { CardCarousel } from "../../../components/ui/card-carousel";
-import WrapButton from "../../../components/ui/wrap-button";
+import { CardCarousel } from "../ui/card-carousel";
+import WrapButton from "../ui/wrap-button";
 
 const Hero = () => {
   const images = [
@@ -40,7 +40,7 @@ const Hero = () => {
       {/* Button */}
       <div className="flex justify-center mt-10">
         <WrapButton href="/docs/components/card-carousel">
-          Explore Now
+          Explore More Collections
         </WrapButton>
       </div>
     </div>
